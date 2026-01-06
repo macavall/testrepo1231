@@ -1,0 +1,14 @@
+C:\Users\macavall\dotnet\dot1\bin\Debug\net8.0\dot1.exe
+C:\Users\macavall\dotnet\dot1\bin\Debug\net8.0\dot1.deps.json
+C:\Users\macavall\dotnet\dot1\bin\Debug\net8.0\dot1.runtimeconfig.json
+C:\Users\macavall\dotnet\dot1\bin\Debug\net8.0\dot1.dll
+C:\Users\macavall\dotnet\dot1\bin\Debug\net8.0\dot1.pdb
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.AssemblyInfoInputs.cache
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.AssemblyInfo.cs
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.csproj.CoreCompileInputs.cache
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.dll
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\refint\dot1.dll
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.pdb
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\dot1.genruntimeconfig.cache
+C:\Users\macavall\dotnet\dot1\obj\Debug\net8.0\ref\dot1.dll
